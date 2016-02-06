@@ -9,8 +9,8 @@ AurduPlilotRS is a fork of the Ardupilot for the [RoverSentry project](https://g
 * [APM2.6 setup and calibration](https://www.youtube.com/watch?v=30cCs4aHdB0)
 * [Mavlink for Dummies](http://api.ning.com/files/i*tFWQTF2R*7Mmw7hksAU-u9IABKNDO9apguOiSOCfvi2znk1tXhur0Bt00jTOldFvob-Sczg3*lDcgChG26QaHZpzEcISM5/MAVLINK_FOR_DUMMIESPart1_v.1.1.pdf) 
 * [Community - DIYDrones](http://diydrones.com)<br>
-* [Issues List](https://github.com/diydrones/ardupilot/issues)<br>
-* [Support Forum](http://ardupilot.com/forum)
-* [Developer Wiki](http://dev.ardupilot.com)<br>
+* [ArduPilot Issues List](https://github.com/diydrones/ardupilot/issues)<br>
+* [ArduPilot Support Forum](http://ardupilot.com/forum)
+* [ArduPilot Developer Wiki](http://dev.ardupilot.com)<br>
 * [Rover wiki](http://rover.ardupilot.com)<br>
 * [APM Planner 2 wiki](http://planner2.ardupilot.com)<br>
